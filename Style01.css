@@ -1,0 +1,619 @@
+/* استيراد خط فاخر */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap');
+
+
+body {
+  margin: 0;
+  background-color: #F2EEE7;
+  /* بيج ناعم */
+  font-family: 'Playfair Display', serif;
+}
+
+
+
+
+/* الشريط العلوي */
+.top-bar {
+  background-color: #6E7051;
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  padding: 6px 0;
+  letter-spacing: 1px;
+}
+
+/* الحاوية الرئيسية */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background-color: #F2EEE7;
+}
+
+/* روابط اليسار */
+.nav-left a {
+  margin-right: 25px;
+  text-decoration: none;
+  color: #4A3428;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+.nav-left a:hover {
+  opacity: 0.6;
+}
+
+/* اللوقو */
+.logo {
+  text-align: center;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #4A3428;
+}
+
+.logo span {
+  font-size: 14px;
+  letter-spacing: 6px;
+  color: #4A3428;
+}
+
+/* الأيقونات */
+.nav-icons a {
+  margin-left: 20px;
+  color: #4A3428;
+  font-size: 18px;
+}
+
+.nav-icons a:hover {
+  opacity: 0.6;
+}
+
+.main-header {
+  border-bottom: 1px solid #e5e0d8;
+}
+
+/* القسم الرئيسي */
+/* .hero {
+  text-align: center;
+  padding-top: 80px;
+} */
+
+/* منطقة اللوقو */
+.logo-area {
+  margin-bottom: 20px;
+  /* : 20%; */
+}
+
+.logo-ar {
+  width: 180px;
+  /* تحكم بحجم اللوقو */
+  display: block;
+  margin: 0 auto;
+}
+
+/* 
+.logo-en {
+  letter-spacing: 8px;
+  font-weight: 400;
+  margin-top: 15px;
+  font-size: 22px;
+} */
+
+
+.logo-ar {
+  filter: drop-shadow(0px 2px 3px rgba(0, 0, 0, 0.05));
+}
+
+/* القسم الرئيسي */
+.hero {
+  text-align: center;
+  padding-top: 60px;
+
+
+  background-image: url("img/grass-removebg-preview.png");
+  background-repeat: repeat-x;
+  /* يكرر العشب عرضياً */
+  background-position: center bottom;
+  /* يحطه أسفل القسم */
+  background-size: auto 170px;
+  /* ارتفاع العشب */
+  padding-bottom: 20px;
+  /* مساحة للحيوانات فوق العشب */
+
+}
+
+/* حجم الحيوانات */
+
+.animals {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 55px;
+  /* position: relative; */
+  /* z-index: 2; */
+  margin-top: 20px;
+}
+
+.animal {
+  height: 130px;
+  width: auto;
+  display: block;
+}
+
+/* .grass-area {
+  margin-top: -80px;   /* يرفع العشب لفوق */
+/* position: relative; */
+/* z-index: 1; */
+
+
+/* .grass-area img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+ */
+
+
+
+.storyQuote {
+  font-style: italic;
+  margin-top: 20px;
+  color: #6E7051;
+  text-align: center;
+}
+
+
+.story {
+  padding: 4rem 6rem;
+  margin: 2rem 0 4rem 0;
+  border-top: 1px solid #e5e0d8;
+}
+
+.story-wrapper {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* الصندوق */
+.storyBox {
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+  margin-bottom: 4rem;
+  transition: 0.3s;
+}
+
+.storyBox:hover {
+  transform: translateY(-6px);
+}
+
+
+
+/* يعكس الاتجاه */
+.storyBox.reverse {
+  flex-direction: row-reverse;
+}
+
+/* الصورة */
+.storyImg {
+  width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border: 6px solid #F2EEE7;
+  transition: 0.3s;
+}
+
+.storyImg:hover {
+  transform: scale(1.03);
+}
+
+/* النص */
+.storyText {
+  max-width: 600px;
+}
+
+.storyBtn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  border: 1px solid #4A3428;
+  color: #4A3428;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.storyBtn:hover {
+  background: #4A3428;
+  color: white;
+}
+
+.storyTitle {
+  font-size: 2.5rem;
+  color: #4A3428;
+  margin-bottom: 1rem;
+  max-width: 600px;
+}
+
+.storyTitle::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: #6E7051;
+  margin-top: 10px;
+}
+
+.storyPar {
+  font-size: 1.35rem;
+  color: #4A3428;
+  line-height: 1.8;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #4A3428;
+  margin-bottom: 4rem;
+  letter-spacing: 2px;
+}
+
+/* قسم المنتجات */
+
+.products {
+  padding: 6rem 6rem;
+  text-align: center;
+}
+
+/* عنوان القسم */
+
+.productsTitle {
+  font-size: 2.6rem;
+  color: #4A3428;
+  margin-bottom: 4rem;
+  letter-spacing: 2px;
+}
+
+/* الحاوية */
+
+.productsContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5rem;
+}
+
+/* الكرت */
+
+.productCard {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+/* صورة المنتج */
+
+.productCard img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition:0.3s;
+}
+
+/* اسم المنتج */
+
+.productName {
+  font-size: 1.2rem;
+  color: #4A3428;
+  margin: 15px 0 5px 0;
+}
+
+/* السعر */
+
+.productPrice {
+  color: #6E7051;
+  font-size: 1rem;
+}
+
+/* تأثير hover */
+
+.productCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+.productCard:hover img{
+transform:scale(1.05);
+}
+
+/* زر التسوق */
+
+.storyBtn,
+.shopBtn{
+  display: inline-block;
+  margin-top: 3rem;
+  padding:14px 36px;
+  border: 1px solid #4A3428;
+  color: #4A3428;
+  text-decoration: none;
+  transition: 0.3s;
+  font-size:16px;
+  letter-spacing:1px;
+}
+
+.shopBtn:hover {
+  background: #4A3428;
+  color: white;
+}
+
+.storyTitle::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: #6b4c3b;
+  margin: 10px auto;
+}
+
+.statsSection {
+  max-width: 1200px;
+  margin: 5rem auto;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* الاحصائيات */
+
+.statsContainer {
+  display: flex;
+  justify-content: center;
+  gap: 6rem;
+  margin-bottom: 3rem;
+}
+.statsContainer{
+border-bottom:1px solid #d6d3cd;
+padding-bottom:2rem;
+}
+
+.statBox h2 {
+  font-size: 2.5rem;
+  color: #5a4a42;
+}
+
+.statBox p {
+  margin-top: 5px;
+  color: #6E7051;
+}
+
+/* الاقتباس */
+
+.brandQuote {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  color: #5a4a42;
+  font-style: italic;
+}
+
+/* المميزات */
+
+.featuresContainer {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+}
+
+.featureBox {
+  max-width: 250px;
+}
+
+.featureBox h3 {
+  margin-bottom: 10px;
+  color: #5a4a42;
+}
+
+.featureBox p {
+  color: #6E7051;
+  font-size: 15px;
+}
+
+
+
+
+
+/* .contactContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+.contactTitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* margin-right: 5rem; */
+/*gap: 5rem;
+}
+
+.contact h3,
+.contact a {
+  color: #6E7051;
+  text-decoration: none;
+}
+
+.emailAndPhone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.socialMedia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.socialMedia a:hover{
+ transform: translateY(-3px);
+ transition: 0.3s;
+}
+.socialMedia a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50px;
+  /*سوينا هذا عشان لما نضيف خلفيه للصوره تكون دائريه */
+/* background-color: rgba(57, 62, 70, 0.5);
+  /*مهم جدا عشان نضيف خلفيه للصوره لانها لو ماكان في خلفيه مارح يبين الا اذا كانت الصوره نفسها فيها خلفيه*/
+/* backdrop-filter: blur(4px);
+  padding: 1rem;
+}
+
+.socialMedia img {
+  width: 24px;
+  height: 24px;
+
+}
+
+footer {
+  color: #6E7051;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin: 2rem auto;
+  max-width: 1200px;
+} */
+
+
+.contactContainer {
+  max-width: 1200px;
+  margin: 4rem auto;
+  text-align: center;
+}
+
+.contactMainTitle {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+}
+
+.contactInfo {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  margin-bottom: 2rem;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contactItem a {
+  text-decoration: none;
+  color: #6E7051;
+  font-size: 18px;
+}
+
+.socialMedia {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 2rem;
+}
+
+.socialMedia a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #9c9c9c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.socialMedia a:hover {
+  transform: translateY(-4px);
+}
+
+.socialMedia img {
+  width: 22px;
+}
+
+footer {
+  text-align: center;
+  margin: 2rem 0;
+  color: #6E7051;
+}
+html{
+scroll-behavior: smooth;
+}
+.navMenu a:hover{
+color:#6E7051;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:0 20px;
+}
+section{
+padding:80px 0;
+}
+
+.searchBar{
+position:fixed;
+top:-100px;
+left:0;
+width:100%;
+background:white;
+padding:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+transition:0.4s;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+z-index:999;
+}
+
+.searchBar input{
+width:50%;
+padding:12px;
+border:1px solid #ddd;
+font-size:16px;
+outline:none;
+}
+
+.searchBar button{
+border:none;
+background:none;
+font-size:20px;
+cursor:pointer;
+}
+
+.searchBar.active{
+top:0;
+}
